@@ -3,7 +3,7 @@
 Bem-vindo ao meu GitHub! Aqui você encontrará projetos, scripts e documentações que refletem minha jornada na área de tecnologia, especialmente em Banco de Dados e Engenharia de Dados.  
 
 ## 🎓 Formação e Objetivos  
-- Atualmente, estou no último semestre da faculdade de **Tecnologia em Banco de Dados**.  
+- Graduado - **Tecnologia em Banco de Dados**.  
 - Meu foco é seguir carreira na área de **Engenharia de Dados**, onde posso aplicar meus conhecimentos em dados, programação e boas práticas de desenvolvimento.  
 
 ## 🚀 Projetos e Organização  
@@ -17,15 +17,15 @@ Bem-vindo ao meu GitHub! Aqui você encontrará projetos, scripts e documentaç�
 
 ## 🛠️ Ferramentas e Práticas  
 - Ainda não utilizei **CI/CD** em meus projetos, mas já possuo conhecimento teórico e estou pronto para aplicar quando necessário.  
-- Estou sempre em busca de melhorar a qualidade dos meus códigos, aplicando **boas práticas de programação** e mantendo tudo bem organizado.  
+- Sempre em busca de melhorar a qualidade dos meus códigos, aplicando **boas práticas de programação** e mantendo organização.  
 
 ## 🌱 Aprendizado Contínuo  
-Estou sempre buscando novos conhecimentos e melhorando minhas habilidades para entregar projetos cada vez mais eficientes e de alta qualidade.  
+Buscando novos conhecimentos e melhorando minhas habilidades para entregar projetos cada vez mais eficientes e de alta qualidade.  
 
 ---
 
 ### 📫 Contato  
-Se quiser entrar em contato comigo, fique à vontade para me enviar uma mensagem:  
+
 - **Email**: [vmartins.oliveira@live.com](mailto:vmartins.oliveira@live.com)  
 - **Telefone**: (31) 97526-4834  
 
